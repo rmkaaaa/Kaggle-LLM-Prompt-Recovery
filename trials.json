@@ -43,5 +43,10 @@
       10,
       11
     ]
+  },
+  "contrast": {
+    "correct": 12,
+    "total": 12,
+    "missed": []
   }
 }
