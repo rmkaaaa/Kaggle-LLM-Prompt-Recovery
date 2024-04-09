@@ -48,5 +48,13 @@
     "correct": 12,
     "total": 12,
     "missed": []
+  },
+  "challenge": {
+    "correct": 4,
+    "total": 6,
+    "missed": [
+      1,
+      3
+    ]
   }
 }
